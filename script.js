@@ -12,16 +12,14 @@ calcBtn.addEventListener("click", function(event){
     let tipValue = document.createElement("p");
     let tipAmount = document.createElement("p");
     let helpText = document.createElement("p");
-    helpText.textContent = "You entered either a negative or percentage above 100 please check and try again"
+    helpText.textContent = "Please enter a bill above 0 and a tip from 1 to 100.";
     tipAmount.textContent = "Tip Amount: UGX " + total;
     tipValue.textContent = "Total Bill: UGX " + totalbill;
+    resultPanel.textContent = "";
 
-    if(bill > 0 && tip <= 100 && tip > 0){
+    if(bill > 0 && tip <= 100 && tip >= 0){
         resultPanel.append(tipAmount);
         resultPanel.append(tipValue);
-        billInput.value = "";
-        tipInput.value = "";
-      //  tipAmount.remove();
     }
     else {
         resultPanel.append(helpText);
