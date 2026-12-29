@@ -1,3 +1,60 @@
+* {
+    box-sizing: border-box;
+}
+body {
+    margin: 0;
+    display: flex;
+    min-height: 100vh;
+    align-items: center;
+    background-image: url(host1.jpg);
+    background-position: center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-attachment: fixed;
+}
+main {
+    margin: 0 auto;
+    max-width: 800px;
+    width: 100%;
+    background-color: white;
+}
+form {
+    display: flex;
+    flex-direction: column;
+    padding: 20px;
+    align-items: flex-start;
+}
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
 /* git add .
-git commit -m "Added the html starter layout"
+git commit -m "Added and bg-image added more html and starter css"
 git push */
