@@ -14,31 +14,42 @@ body {
 }
 main {
     margin: 0 auto;
-    max-width: 800px;
-    width: 100%;
+    max-width: 520px;
+    width: 90%;
     background-color: white;
+    padding: 20px;
+}
+main h1 {
+    text-align: center;
+    text-decoration: underline;
+
 }
 form {
     display: flex;
     flex-direction: column;
     padding: 20px;
-    align-items: flex-start;
+    gap: 10px;
+    /* align-items: flex-start; */
 }
-
-
-
-
-
-
-
-
-
-
-
-
-
-
-
+form input {
+    padding: 7px;
+    border: 2px solid gray;
+    border-radius: 7px;
+}
+form label {
+    font-weight: bold;
+    font-size: 1.2rem;
+}
+form button {
+    display: inline;
+    padding: 7px;
+    border: 2px solid gray;
+    border-radius: 7px;
+    background-color: blue;
+    color: white;
+    width: 100%;
+    max-width: 7rem;
+}
 
 
 
@@ -56,5 +67,5 @@ form {
 
 
 /* git add .
-git commit -m "Added and bg-image added more html and starter css"
+git commit -m "Added finished styling for now"
 git push */
