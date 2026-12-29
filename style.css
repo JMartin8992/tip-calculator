@@ -18,11 +18,11 @@ main {
     width: 90%;
     background-color: white;
     padding: 20px;
+    border-radius: 12px;
 }
 main h1 {
     text-align: center;
     text-decoration: underline;
-
 }
 form {
     display: flex;
@@ -42,13 +42,13 @@ form label {
 }
 form button {
     display: inline;
-    padding: 7px;
+    padding: 8px;
     border: 2px solid gray;
     border-radius: 7px;
     background-color: blue;
     color: white;
     width: 100%;
-    max-width: 7rem;
+    max-width: 6rem;
 }
 
 
@@ -67,5 +67,5 @@ form button {
 
 
 /* git add .
-git commit -m "Added finished styling for now"
+git commit -m "added JS"
 git push */
